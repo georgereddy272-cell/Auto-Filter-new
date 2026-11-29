@@ -1,9 +1,9 @@
 version: '3.8'
 
 services:
-  tjmoviebot:
+  Official_HDL:
     build: .
-    container_name: tj_movie_bot
+    container_name: Official_HDL
     restart: always
     env_file:
       - .env
